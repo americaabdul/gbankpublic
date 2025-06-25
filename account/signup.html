@@ -17,7 +17,7 @@
 
     <div class="nav-bar">
       <a href="../index.html">Home</a>
-      <a href="../accounts.html">Account Information</a>
+      <a href="../accounts.html">Accounts</a>
       <a href="./sso.html">Member Login</a>
     </div>
 
@@ -122,20 +122,7 @@
     </div>
   </div>
 
-  <script>
-    function selectAccount(accountType) {
-      // Remove selected class from all cards
-      document.querySelectorAll('.account-card').forEach(card => {
-        card.classList.remove('selected');
-      });
 
-      // Add selected class to clicked card
-      event.currentTarget.classList.add('selected');
-
-      // Check the radio button
-      document.getElementById(accountType).checked = true;
-    }
-  </script>
 
   <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
   <script src="../src/script.js"></script>
