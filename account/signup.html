@@ -29,7 +29,7 @@
           class="required">*</span> to open your new Gbank account. Processing time is typically 1-2 business days.
       </div>
 
-      <form>
+      <form onsubmit="handleSignup(event)">
         <div class="section-header">Personal Information</div>
         <table class="form-table">
           <tr>
@@ -57,7 +57,7 @@
         <div class="section-header">Account Selection</div>
         <div class="account-cards-container">
           <div class="account-cards">
-            <div class="account-card" onclick="selectAccount('saveeveryday')">
+            <div class="account-card" onclick="selectAccount('saveeveryday', event)">
               <input type="radio" name="accountType" value="saveeveryday" id="saveeveryday" required>
               <h3>SAVEveryday</h3>
               <div class="price">$7.50/month</div>
@@ -65,7 +65,7 @@
                 account.</div>
             </div>
 
-            <div class="account-card" onclick="selectAccount('goonsaver')">
+            <div class="account-card" onclick="selectAccount('goonsaver', event)">
               <input type="radio" name="accountType" value="goonsaver" id="goonsaver" required>
               <h3>Goon+ Super Saver</h3>
               <div class="price">$80/week</div>
@@ -73,7 +73,7 @@
               </div>
             </div>
 
-            <div class="account-card" onclick="selectAccount('credit')">
+            <div class="account-card" onclick="selectAccount('credit', event)">
               <input type="radio" name="accountType" value="credit" id="credit" required>
               <h3>Credit Account</h3>
               <div class="price">$150/year</div>
@@ -91,7 +91,7 @@
           </tr>
           <tr>
             <td class="label-cell">Confirm Password <span class="required">*</span>:</td>
-            <td><input type="password" name="confirmPassword" required id="password"></td>
+            <td><input type="password" name="confirmPassword" required id="confirmPassword"></td>
           </tr>
         </table>
 
