@@ -1,0 +1,94 @@
+
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <title>Gbank Sign Up</title>
+  <link href="../src/styles/style.css" rel="stylesheet" type="text/css" />
+  <h1 class="title"><img src="https://freepnglogo.com/images/all_img/google-icon-2010-2015-74cc.png"
+      class="h-logo">Gbank</h1>
+  <p class="tagline"><em>Welcome to the Gbank Site</em></p>
+  <ul class="navbar">
+    <li class="nav"><a href="../index.html">Home</a></li>
+    <li class="nav"><a href="../accounts.html">Accounts</a></li>
+    <li class="nav"><a href="./sso.html">Log In</a></li>
+  </ul>
+</head>
+
+<body>
+  <div class="hero">
+    <img src="https://freepnglogo.com/images/all_img/google-icon-2010-2015-74cc.png" class="logo">
+    <h2 class="heroheader">Join Gbank Today</h2>
+    <p class="herotext">Create your account and start banking with us!</p>
+  </div>
+  
+  <div class="content">
+    <h2 class="contentheader">Sign Up for Your Account</h2>
+    <form class="signup-form">
+      <div class="form-group">
+        <label for="firstName">First Name:</label>
+        <input type="text" id="firstName" name="firstName" required>
+      </div>
+      
+      <div class="form-group">
+        <label for="lastName">Last Name:</label>
+        <input type="text" id="lastName" name="lastName" required>
+      </div>
+      
+      <div class="form-group">
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required>
+      </div>
+      
+      <div class="form-group">
+        <label for="phone">Phone Number:</label>
+        <input type="tel" id="phone" name="phone" required>
+      </div>
+      
+      <div class="form-group">
+        <label for="dateOfBirth">Date of Birth:</label>
+        <input type="date" id="dateOfBirth" name="dateOfBirth" required>
+      </div>
+      
+      <div class="form-group">
+        <label for="accountType">Account Type:</label>
+        <select id="accountType" name="accountType" required>
+          <option value="">Select an account type</option>
+          <option value="saveeveryday">SAVEveryday - $7.50/month</option>
+          <option value="goonsaver">Goon+ Super Saver - $80/week</option>
+          <option value="credit">Credit - $150/year</option>
+        </select>
+      </div>
+      
+      <div class="form-group">
+        <label for="password">Password:</label>
+        <input type="password" id="password" name="password" required>
+      </div>
+      
+      <div class="form-group">
+        <label for="confirmPassword">Confirm Password:</label>
+        <input type="password" id="confirmPassword" name="confirmPassword" required>
+      </div>
+      
+      <div class="form-group checkbox-group">
+        <input type="checkbox" id="terms" name="terms" required>
+        <label for="terms">I agree to the Terms and Conditions</label>
+      </div>
+      
+      <button type="submit" class="button">Create Account</button>
+    </form>
+    
+    <p class="login-link">Already have an account? <a href="./sso.html">Log in here</a></p>
+  </div>
+
+  <div class="footer">
+    <p>&copy; 2023 Gbank. All rights reserved.</p>
+  </div>
+
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <script src="../src/script.js"></script>
+</body>
+
+</html>
