@@ -9,4 +9,6 @@ function selectAccount(accountType) {
 
   // Check the radio button
   document.getElementById(accountType).checked = true;
+
+  return accountType;
 }
