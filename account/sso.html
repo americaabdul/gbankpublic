@@ -1,0 +1,94 @@
+
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <title>Gbank - Member Login</title>
+  <link href="../src/styles/style.css" rel="stylesheet" type="text/css" />
+</head>
+
+<body>
+  <div class="container">
+    <div class="header">
+      <img src="https://pngimg.com/d/letter_g_PNG5.png" alt="Gbank Logo" class="logo">
+      <h1>Gbank</h1>
+    </div>
+
+    <div class="nav-bar">
+      <a href="../index.html">Home</a>
+      <a href="../accounts.html">Accounts</a>
+      <a href="./sso.html">Member Login</a>
+    </div>
+
+    <div class="main-content">
+      <div class="section-header">Sign in to Gbank Online Banking</div>
+
+      <div class="login-container">
+        <div class="login-form-section">
+          <form class="login-form">
+            <div class="form-group">
+              <label for="customerId">Customer ID</label>
+              <input type="text" id="customerId" name="customerId" required>
+            </div>
+
+            <div class="form-group">
+              <label for="password">Password</label>
+              <input type="password" id="password" name="password" required>
+            </div>
+
+            <div class="checkbox-container">
+              <input type="checkbox" id="remember" name="remember">
+              <label for="remember">Remember customer ID</label>
+            </div>
+
+            <button type="submit" class="submit-button login-button">Sign in</button>
+
+            <div class="login-links">
+              <a href="#" class="forgot-link">Forgot customer ID or password?</a>
+            </div>
+          </form>
+
+          <div class="security-reminder">
+            <div class="security-header">
+              <span class="lock-icon">🔒</span>
+              <div>
+                <strong>Security reminder</strong><br>
+                <span class="protect-text">Gbank Protect™</span>
+              </div>
+            </div>
+            
+            <ul class="security-list">
+              <li>Don't sign in if you are sharing access to your computer</li>
+              <li>Never share your security codes or passwords with anyone</li>
+              <li>Call us on 132 032 if you are being asked to do this</li>
+            </ul>
+
+            <a href="#" class="security-link">Learn more about staying safe</a>
+          </div>
+        </div>
+
+        <div class="sidebar">
+          <div class="sidebar-item">▶ Register for Online Banking</div>
+          <div class="sidebar-item">▶ Online Help</div>
+          <div class="sidebar-item">▶ What's new</div>
+          <div class="sidebar-item">▶ Online Banking features</div>
+        </div>
+      </div>
+
+      <div class="powered-by">
+        Secure login powered by Gbank Security | Need an account? <a href="./signup.html">Sign Up Today</a>
+      </div>
+    </div>
+
+    <div class="footer">
+      &copy; Gbank Kansas 2025
+    </div>
+  </div>
+
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <script src="../src/script.js"></script>
+</body>
+
+</html>
