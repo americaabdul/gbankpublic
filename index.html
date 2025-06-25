@@ -1,43 +1,84 @@
+
 <!DOCTYPE html>
 <html>
-
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width">
-  <title>Gbank</title>
+  <title>RealBanking - Gbank Home</title>
   <link href="./src/styles/style.css" rel="stylesheet" type="text/css" />
-  <h1 class="title"><img src="https://freepnglogo.com/images/all_img/google-icon-2010-2015-74cc.png"
-      class="h-logo">Gbank</h1>
-  <p class="tagline"><em>Welcome to the Gbank Site</em></p>
-  <ul class="navbar">
-    <li class="nav"><a href="index.html">Home</a></li>
-    <li class="nav"><a href="accounts.html">Accounts</a></li>
-    <li class="nav"><a href="./account/sso.html">Log In</a></li>
-  </ul>
 </head>
 
 <body>
-  <div class="hero">
-    <img src="https://freepnglogo.com/images/all_img/google-icon-2010-2015-74cc.png" class="logo">
-    <h2 class="heroheader">Gbank sigmas with you</h2>
-    <p class="herotext">We provide the best banking experience for you grandma.</p>
-    <button class="button"><a href="accounts.html">Get an account today</a></button>
+  <div class="container">
+    <div class="header">
+      <h1>RealBanking - Gbank Online Banking</h1>
+    </div>
+
+    <div class="nav-bar">
+      <a href="index.html">Home</a>
+      <a href="accounts.html">Account Information</a>
+      <a href="./account/sso.html">Member Login</a>
+      <a href="./account/signup.html">New Account</a>
+      <a href="#">Help</a>
+      <a href="#">Contact Us</a>
+    </div>
+
+    <div class="main-content">
+      <div class="section-header">Welcome to Gbank Online Banking Services</div>
+      
+      <div class="info-box">
+        <strong>Gbank sigmas with you</strong> - We provide the best banking experience for you and your family. Operating since 1814 with 209 years of trusted service!
+      </div>
+
+      <table class="form-table">
+        <tr>
+          <td class="label-cell">Why Choose Gbank?</td>
+          <td>Gbank is cheap, reliable, and established. We've been operating for 209 years with proven stability and customer satisfaction.</td>
+        </tr>
+        <tr>
+          <td class="label-cell">Quick Access:</td>
+          <td>
+            <button class="submit-button" onclick="location.href='accounts.html'">View Account Types</button>
+            <button class="submit-button" onclick="location.href='./account/signup.html'">Open New Account</button>
+          </td>
+        </tr>
+      </table>
+
+      <div class="section-header">Featured Services</div>
+      
+      <div class="account-cards-container">
+        <div class="account-cards">
+          <div class="account-card">
+            <h3>Online Banking</h3>
+            <div class="price">24/7 Access</div>
+            <div class="description">Check balances, transfer funds, and pay bills anytime from anywhere.</div>
+          </div>
+
+          <div class="account-card">
+            <h3>Mobile Banking</h3>
+            <div class="price">Free App</div>
+            <div class="description">Full banking features on your smartphone with secure login and notifications.</div>
+          </div>
+
+          <div class="account-card">
+            <h3>Customer Support</h3>
+            <div class="price">Expert Help</div>
+            <div class="description">Dedicated support team available Monday-Friday 8AM-6PM EST.</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="powered-by">
+        Secure banking powered by RealBanking technology | New customers: <a href="./account/signup.html">Sign Up Today</a>
+      </div>
+    </div>
+
+    <div class="footer">
+      &copy; 2023 RealBanking - Official Gbank Online Banking Platform
+    </div>
   </div>
-  <div class="content">
-    <h2 class="contentheader">Why Gbank?</h2>
-    <p class="contenttext">Gbank is cheap, reliable, and old. We've been operating for 209 years!</p>
-    <button class="button"><a href="accounts.html">Open an account</a></button>
-  </div>
-
-  <div class="footer">
-    <p>&copy; 2023 Gbank. All rights reserved.</p>
-  </div>
-
-
-
 
   <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
   <script src="./src/script.js"></script>
 </body>
-
 </html>

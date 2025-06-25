@@ -1,58 +1,93 @@
+
 <!DOCTYPE html>
 <html>
-
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width">
-  <title>Gbank Accounts</title>
+  <title>RealBanking - Gbank Account Types</title>
   <link href="./src/styles/style.css" rel="stylesheet" type="text/css" />
-  <h1 class="title"><img src="https://freepnglogo.com/images/all_img/google-icon-2010-2015-74cc.png"
-      class="h-logo">Gbank</h1>
-  <p class="tagline"><em>Welcome to the Gbank Site</em></p>
-  <ul class="navbar">
-    <li class="nav"><a href="index.html">Home</a></li>
-    <li class="nav"><a href="accounts.html">Accounts</a></li>
-    <li class="nav"><a href="./account/sso.html">Log In</a></li>
-  </ul>
 </head>
 
 <body>
-  <div class="hero">
-    <img src="https://freepnglogo.com/images/all_img/google-icon-2010-2015-74cc.png" class="logo">
-    <h2 class="heroheader">The best bank accounts</h2>
-    <p class="herotext">(for your grandma)</p>
-  </div>
-  <div class="pricing">
-    <h2 class="contentheader">Our Accounts</h2>
-    <div class="pricing-table">
-      <div class="pricing-column">
-        <h3 class="pricing-header">SAVEveryday</h3>
-        <p class="pricing-price">$7.50/month</p>
-        <p class="pricing-text">Save and spend! The one account to rule them all, and get 0.5% interest p.a.</p>
-        <button class="button">Open account</button>
+  <div class="container">
+    <div class="header">
+      <h1>RealBanking - Gbank Account Selection</h1>
+    </div>
+
+    <div class="nav-bar">
+      <a href="index.html">Home</a>
+      <a href="accounts.html">Account Information</a>
+      <a href="./account/sso.html">Member Login</a>
+      <a href="./account/signup.html">New Account</a>
+      <a href="#">Help</a>
+      <a href="#">Contact Us</a>
+    </div>
+
+    <div class="main-content">
+      <div class="section-header">Choose Your Gbank Account Type</div>
+      
+      <div class="info-box">
+        <strong>The best bank accounts (for your grandma)</strong> - Select from our range of competitive banking solutions designed to meet your financial needs.
       </div>
-      <div class="pricing-column">
-        <h3 class="pricing-header">Goon+ Super Saver</h3>
-        <p class="pricing-price">$80/week</p>
-        <p class="pricing-text">3% interest! The top in THE COUNTRY! LIMITED TIME ONLY! Get now!</p>
-        <button class="button">Open account</button>
+
+      <div class="account-cards-container">
+        <div class="account-cards">
+          <div class="account-card">
+            <h3>SAVEveryday</h3>
+            <div class="price">$7.50/month</div>
+            <div class="description">Save and spend! The one account to rule them all, and get 0.5% interest p.a. Perfect for daily banking needs with no minimum balance requirements.</div>
+            <center><button class="submit-button" onclick="location.href='./account/signup.html'">Open Account</button></center>
+          </div>
+
+          <div class="account-card">
+            <h3>Goon+ Super Saver</h3>
+            <div class="price">$80/week</div>
+            <div class="description">3% interest! The top in THE COUNTRY! LIMITED TIME ONLY! Get now! Premium savings solution for serious savers looking to maximize returns.</div>
+            <center><button class="submit-button" onclick="location.href='./account/signup.html'">Open Account</button></center>
+          </div>
+
+          <div class="account-card">
+            <h3>Credit Account</h3>
+            <div class="price">$150/year</div>
+            <div class="description">Guaranteed to make your mortgage cheaper. Professional credit solutions with competitive rates and flexible terms for qualified applicants.</div>
+            <center><button class="submit-button" onclick="location.href='./account/signup.html'">Open Account</button></center>
+          </div>
+        </div>
       </div>
-      <div class="pricing-column">
-        <h3 class="pricing-header">Credit</h3>
-        <p class="pricing-price">$150/year</p>
-        <p class="pricing-text">Guarenteed to make your mortgage cheaper.</p>
-        <button class="button">Open account</button>
+
+      <div class="section-header">Account Comparison</div>
+      
+      <table class="form-table">
+        <tr>
+          <td class="label-cell">SAVEveryday:</td>
+          <td>Daily banking with debit card, online banking, 0.5% interest, $7.50 monthly fee</td>
+        </tr>
+        <tr>
+          <td class="label-cell">Goon+ Super Saver:</td>
+          <td>High-yield savings, 3% interest rate, limited-time promotional offer, $80 weekly fee</td>
+        </tr>
+        <tr>
+          <td class="label-cell">Credit Account:</td>
+          <td>Credit facilities, mortgage solutions, professional lending services, $150 annual fee</td>
+        </tr>
+      </table>
+
+      <div class="checkbox-container">
+        <input type="checkbox" id="newsletter" name="newsletter">
+        <label for="newsletter">I would like to receive account updates and promotional offers via email</label>
+      </div>
+
+      <div class="powered-by">
+        All accounts insured by FDIC | Questions? <a href="./account/sso.html">Contact Support</a>
       </div>
     </div>
-  </div>
-  <div class="footer">
-    <p>&copy; 2023 Gbank. All rights reserved.</p>
-  </div>
 
-
+    <div class="footer">
+      &copy; 2023 RealBanking - Official Gbank Account Services
+    </div>
+  </div>
 
   <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
   <script src="./src/script.js"></script>
 </body>
-
 </html>
